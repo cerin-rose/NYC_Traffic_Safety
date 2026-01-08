@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+geopandas
+streamlit
+requests
+plotly
+shapely
+duckdb
+pyarrow
+scikit-learn
+statsmodels
+missingno
+folium
+streamlit-folium
